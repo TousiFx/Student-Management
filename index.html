@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Management</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <form>
+        <div>
+          <label for="">Student Name :</label>
+          <input type="text" id="input-data" />
+        </div>
+        <label for="">Marks :</label>
+        <input type="number" min="1" max="100" id="input-marks" />
+        <button id="btn">Add Student</button>
+      </form>
+      <br />
+      <div class="studen-id">
+        <ul id="list"></ul>
+      </div>
+      <br />
+      <div class="Statistics">
+        <p>Total Students:<span id="total-std"></span></p>
+        <p>Highest Marks:<span id="high-mark"></span></p>
+        <p>Lowest Marks:<span id="low-mark"></span></p>
+        <p>Average Marks:<span id="avg-mar"></span></p>
+        <p>Passed Students:<span id="pass-std"></span></p>
+        <p>Fail Students:<span id="fail-std"></span></p>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
